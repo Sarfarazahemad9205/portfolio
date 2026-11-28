@@ -1,21 +1,25 @@
 # Sarfaraz — Developer Portfolio
 
-Modular React + TypeScript portfolio built with Vite. The dark editorial direction and animated marquee take cues from the supplied 3D creator brief; the portrait is replaced with a code-inspired CSS illustration.
+Portfolio for Sarfaraz, a final-year Computer Science and Engineering student at JSSSTU Mysuru. Built with React, TypeScript, and Vite.
+
+## Selected projects
+
+1. [Classora](https://github.com/Sarfarazahemad9205/Classora) — Full-stack Class 10 learning platform with student browsing and admin-managed resources.
+2. [CrowdShield AI](https://github.com/Sarfarazahemad9205/CrowdShield-AI) — Uploaded-video prototype that tracks people, displays annotated footage, and scores crowd movement against a normal baseline.
+3. [SilentBridge](https://github.com/Sarfarazahemad9205/Indian-sign-language) — Camera-based Indian Sign Language gesture recognition prototype.
 
 ## Run locally
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Create a production build with `npm run build`.
+Run `npm run build` to type-check the app and create a production build.
 
 ## Where to edit
 
-- `src/data/portfolio.ts` — profile, contact URLs, technologies, skills, projects, and focus areas.
-- `src/components/` — independent header, hero, about, skills, project, education, contact, marquee, and footer sections.
-- `src/styles.css` — responsive visual system and reduced-motion behavior.
-- `src/App.tsx` — page section order.
-
-Set `email`, `github`, `linkedin`, and `resumePath` in the profile object when those real destinations/files are ready. Repository and deployment buttons are intentionally omitted until real project URLs are added.
+- `src/data/portfolio.ts` holds the profile, project cards, and links. A project can have an optional live or recorded demo.
+- `src/components/ProjectsSection.tsx` renders the project cards.
+- `src/App.tsx` controls the page section order.
+- `src/styles.css` controls the layout and responsive styles.
