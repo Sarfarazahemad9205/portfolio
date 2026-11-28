@@ -23,10 +23,53 @@ export const skillGroups = [
   { title: 'Computer science', skills: ['Data structures & algorithms', 'Object-oriented programming', 'DBMS', 'Operating systems', 'Computer networks'] },
 ]
 
-export const projects = [
-  { id: '01', title: 'SilentBridge', category: 'Machine learning · Computer vision · Accessibility', description: 'An Indian Sign Language recognition project exploring more accessible communication. MediaPipe extracts hand landmarks while a Random Forest classifier recognizes sign patterns through a web interface.', features: ['Hand-landmark feature extraction', 'Machine learning sign classification', 'Web-based recognition interface'], technologies: ['Python', 'MediaPipe', 'Random Forest', 'React.js', 'TensorFlow.js', 'Three.js', 'Bootstrap'], status: 'Project', repository: 'https://github.com/Sarfarazahemad9205/Indian-sign-language' },
-  { id: '02', title: 'CrowdShield AI', category: 'AI · Computer vision · Risk analysis', description: 'A crowd-monitoring risk-analysis prototype that detects and tracks people in video, extracts movement features, and estimates crowd-risk levels using a computer-vision pipeline.', features: ['YOLO person detection with ByteTrack', 'Movement, speed and density features', 'Risk-level dashboard workflow'], technologies: ['Python', 'YOLO11n', 'ByteTrack', 'OpenCV', 'Pandas', 'NumPy', 'FastAPI', 'React.js'], status: 'Risk-analysis prototype', repository: 'https://github.com/Sarfarazahemad9205/CrowdShield-AI' },
-  { id: '03', title: 'Classora', category: 'Full-stack development · EdTech', description: 'A full-stack e-learning platform that organizes Class 10 learning materials into subjects and chapters, with notes, PDFs and video links.', features: ['Registration and OTP email verification', 'JWT authentication with password hashing', 'Subject, chapter and learning-material management'], technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'Cloudinary', 'Nodemailer'], status: 'Project', repository: 'https://github.com/Sarfarazahemad9205/Classora' },
+type Project = {
+  id: string
+  initials: string
+  title: string
+  category: string
+  description: string
+  features: string[]
+  technologies: string[]
+  status: string
+  repository: string
+  demo?: { url: string; label: 'Live demo' | 'Watch demo' }
+}
+
+export const projects: Project[] = [
+  {
+    id: 'classora',
+    initials: 'CL',
+    title: 'Classora',
+    category: 'Full-stack development · EdTech',
+    description: 'Full-stack Class 10 learning platform where students browse subject and chapter resources and admins manage notes, PDFs, and video links.',
+    features: ['Email OTP verification and JWT authentication', 'Admin-only subject management', 'PDF storage and delivery through Cloudinary'],
+    technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'Cloudinary'],
+    status: 'Full-stack application',
+    repository: 'https://github.com/Sarfarazahemad9205/Classora',
+  },
+  {
+    id: 'crowdshield',
+    initials: 'CS',
+    title: 'CrowdShield AI',
+    category: 'Computer vision · Crowd-risk analysis',
+    description: 'Crowd-risk analysis prototype that detects and tracks people in uploaded videos, scores movement against a normal baseline, and returns an annotated video and risk assessment.',
+    features: ['Person detection with YOLO11n and tracking with ByteTrack', 'Movement analysis in five-second windows', 'Video upload and results through a React dashboard and FastAPI'],
+    technologies: ['Python', 'YOLO11n', 'ByteTrack', 'OpenCV', 'FastAPI', 'React'],
+    status: 'Video analysis prototype',
+    repository: 'https://github.com/Sarfarazahemad9205/CrowdShield-AI',
+  },
+  {
+    id: 'silentbridge',
+    initials: 'SB',
+    title: 'SilentBridge',
+    category: 'Computer vision · Accessibility',
+    description: 'Camera-based Indian Sign Language gesture recognition prototype for a defined set of signs.',
+    features: ['Hand-landmark feature extraction', 'Gesture classification'],
+    technologies: [],
+    status: 'Recognition prototype',
+    repository: 'https://github.com/Sarfarazahemad9205/Indian-sign-language',
+  },
 ]
 
 export const focusAreas = [
